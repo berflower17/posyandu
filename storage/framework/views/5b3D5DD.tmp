@@ -1,0 +1,239 @@
+
+
+<?php $__env->startSection('title', 'Home'); ?>
+
+<?php $__env->startSection('content'); ?>
+
+<!-- HERO -->
+<section class="py-5 text-white text-center" style="background: linear-gradient(to right, #198754, #20c997);">
+    <div class="container">
+
+        <h1 class="display-5 fw-bold">
+            Sistem Informasi Posyandu
+        </h1>
+
+        <p class="lead mt-3">
+            Monitoring kesehatan ibu dan anak berbasis web
+        </p>
+
+        <a href="#jadwal" class="btn btn-light mt-3">
+            Lihat Jadwal
+        </a>
+
+    </div>
+</section>
+
+
+<!-- POSYANDU -->
+<section class="py-5">
+    <div class="container">
+
+        <h3 class="mb-4 text-center">Data Posyandu</h3>
+
+        <div class="table-responsive">
+            <table class="table table-bordered text-center">
+
+                <thead class="table-success">
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Posyandu</th>
+                        <th>Wilayah</th>
+                        <th>Kader</th>
+                        <th>Jumlah Balita</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Posyandu Melati</td>
+                        <td>Bengkong</td>
+                        <td>5</td>
+                        <td>120</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Posyandu Mawar</td>
+                        <td>Batu Ampar</td>
+                        <td>4</td>
+                        <td>98</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </div>
+</section>
+
+<!-- TENTANG -->
+<section class="py-5">
+    <div class="container text-center">
+
+        <h2 class="section-title">
+            Tentang Posyandu
+        </h2>
+
+        <p>
+            Posyandu adalah pusat pelayanan kesehatan masyarakat
+            untuk ibu dan anak.
+        </p>
+
+    </div>
+</section>
+
+<!-- JADWAL POSYANDU -->
+<section id="jadwal" class="py-5 bg-light">
+    <div class="container">
+
+        <h3 class="text-center mb-4">Jadwal Posyandu</h3>
+
+        <div class="row text-center">
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Posyandu Melati</h5>
+                    <p>Setiap Tanggal 5</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Posyandu Mawar</h5>
+                    <p>Setiap Tanggal 10</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Posyandu Anggrek</h5>
+                    <p>Setiap Tanggal 15</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- GALERI -->
+<section class="py-5">
+    <div class="container">
+
+        <h3 class="text-center mb-4">Galeri Kegiatan</h3>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+                <img src="<?php echo e(asset('assets/images/galeri1.jpg')); ?>" class="img-fluid rounded">
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <img src="<?php echo e(asset('assets/images/galeri2.jpg')); ?>" class="img-fluid rounded">
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <img src="<?php echo e(asset('assets/images/galeri3.jpg')); ?>" class="img-fluid rounded">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BANNER -->
+<section class="py-5 text-center text-white" style="background: #198754;">
+    <div class="container">
+
+        <h3>Ayo Ikut Posyandu!</h3>
+        <p>Jaga kesehatan ibu dan anak bersama kami</p>
+
+        <a href="#" class="btn btn-light">
+            Daftar Sekarang
+        </a>
+
+    </div>
+</section>
+
+<!-- BERITA -->
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <h3 class="text-center mb-4">Berita Kesehatan</h3>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Tips Gizi Anak</h5>
+                        <p>Pentingnya nutrisi seimbang untuk balita.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Imunisasi Lengkap</h5>
+                        <p>Jadwal imunisasi yang harus dipenuhi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5>Kesehatan Ibu Hamil</h5>
+                        <p>Pentingnya kontrol rutin ke posyandu.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- LAYANAN -->
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <h2 class="section-title text-center">
+            Layanan Kami
+        </h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <h4>Imunisasi</h4>
+                    <p>Layanan imunisasi balita.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <h4>Pemeriksaan Ibu</h4>
+                    <p>Pemeriksaan kesehatan ibu hamil.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-4 text-center">
+                    <h4>Konsultasi</h4>
+                    <p>Konsultasi kesehatan keluarga.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<?php $__env->stopSection(); ?>
+<?php echo $__env->make('layouts.app', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH C:\laragon\www\posyandu\resources\views/landing/index.blade.php ENDPATH**/ ?>

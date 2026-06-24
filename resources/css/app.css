@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .public-page {
+        background: #f8faf9;
+        color: #1f2937;
+    }
+
+    .hero-section {
+        margin-top: 56px;
+    }
+
+    .hero-image {
+        height: min(72vh, 620px);
+        min-height: 360px;
+        object-fit: cover;
+    }
+
+    .carousel-caption {
+        right: 12%;
+        left: 12%;
+        bottom: 18%;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    .carousel-caption h1 {
+        font-size: clamp(2rem, 4vw, 4rem);
+        line-height: 1.05;
+    }
+
+    .carousel-caption p {
+        font-size: clamp(1rem, 1.7vw, 1.35rem);
+    }
+
+    .section-title {
+        font-weight: 700;
+        color: #166534;
+        margin-bottom: 0.75rem;
+    }
+
+    #jadwal-posyandu {
+        padding: 4rem 0;
+        background: #f3faf5;
+    }
+
+    .jadwalSwiper {
+        padding: 0.25rem 0.25rem 0.75rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .carousel-caption {
+        display: block;
+        bottom: 12%;
+    }
+
+    .hero-image {
+        min-height: 420px;
+    }
+}
